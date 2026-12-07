@@ -1,0 +1,11 @@
+Model Information:
+* title:	Low-Poly FN SCAR-L
+* source:	https://sketchfab.com/3d-models/low-poly-fn-scar-l-b1e821e1e3464bdca3b34531c06f2952
+* author:	TastyTony (https://sketchfab.com/TastyTony)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Low-Poly FN SCAR-L" (https://sketchfab.com/3d-models/low-poly-fn-scar-l-b1e821e1e3464bdca3b34531c06f2952) by TastyTony (https://sketchfab.com/TastyTony) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
